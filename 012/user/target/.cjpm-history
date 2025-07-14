@@ -1,0 +1,557 @@
+{
+  "resolves": [
+    {
+      "rootPackageName": "user",
+      "modulePath": ".",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/src/model",
+      "fullName": "user.model",
+      "isMacroPackage": false,
+      "output-type": "static",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [],
+      "c_libs": {
+        "mysqlclient": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/lib",
+        "mysqlclient_cj": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/lib"
+      },
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "utility",
+      "modulePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src",
+      "fullName": "utility",
+      "isMacroPackage": false,
+      "output-type": "dynamic",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [],
+      "c_libs": {},
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "utility",
+      "modulePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/base",
+      "fullName": "utility.base",
+      "isMacroPackage": false,
+      "output-type": "dynamic",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [],
+      "c_libs": {},
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "utility",
+      "modulePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/base/macros",
+      "fullName": "utility.base.macros",
+      "isMacroPackage": true,
+      "output-type": "dynamic",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [],
+      "c_libs": {},
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "utility",
+      "modulePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/cache",
+      "fullName": "utility.cache",
+      "isMacroPackage": false,
+      "output-type": "dynamic",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [],
+      "c_libs": {},
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "utility",
+      "modulePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/collection",
+      "fullName": "utility.collection",
+      "isMacroPackage": false,
+      "output-type": "dynamic",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [],
+      "c_libs": {},
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "utility",
+      "modulePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/db/macros",
+      "fullName": "utility.db.macros",
+      "isMacroPackage": true,
+      "output-type": "dynamic",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [],
+      "c_libs": {},
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "utility",
+      "modulePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/exception",
+      "fullName": "utility.exception",
+      "isMacroPackage": false,
+      "output-type": "dynamic",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [],
+      "c_libs": {},
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "utility",
+      "modulePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/http/macros",
+      "fullName": "utility.http.macros",
+      "isMacroPackage": true,
+      "output-type": "dynamic",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [],
+      "c_libs": {},
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "user",
+      "modulePath": ".",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/src/macros",
+      "fullName": "user.macros",
+      "isMacroPackage": true,
+      "output-type": "dynamic",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [
+        "utility.db.macros"
+      ],
+      "c_libs": {
+        "mysqlclient": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/lib",
+        "mysqlclient_cj": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/lib"
+      },
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "user",
+      "modulePath": ".",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/src/model/po",
+      "fullName": "user.model.po",
+      "isMacroPackage": false,
+      "output-type": "static",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [
+        "utility.base.macros"
+      ],
+      "c_libs": {
+        "mysqlclient": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/lib",
+        "mysqlclient_cj": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/lib"
+      },
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "utility",
+      "modulePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/db/exception",
+      "fullName": "utility.db.exception",
+      "isMacroPackage": false,
+      "output-type": "dynamic",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [
+        "utility.exception"
+      ],
+      "c_libs": {},
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "utility",
+      "modulePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/http/exception",
+      "fullName": "utility.http.exception",
+      "isMacroPackage": false,
+      "output-type": "dynamic",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [
+        "utility.exception"
+      ],
+      "c_libs": {},
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "utility",
+      "modulePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/jwt/exception",
+      "fullName": "utility.jwt.exception",
+      "isMacroPackage": false,
+      "output-type": "dynamic",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [
+        "utility.exception"
+      ],
+      "c_libs": {},
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "utility",
+      "modulePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/db",
+      "fullName": "utility.db",
+      "isMacroPackage": false,
+      "output-type": "dynamic",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [
+        "utility.db.exception",
+        "utility.exception"
+      ],
+      "c_libs": {},
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "utility",
+      "modulePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/http",
+      "fullName": "utility.http",
+      "isMacroPackage": false,
+      "output-type": "dynamic",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [
+        "utility.collection",
+        "utility.exception",
+        "utility.http.exception"
+      ],
+      "c_libs": {},
+      "hasTestFiles": true,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "utility",
+      "modulePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/jwt",
+      "fullName": "utility.jwt",
+      "isMacroPackage": false,
+      "output-type": "dynamic",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [
+        "utility.jwt.exception"
+      ],
+      "c_libs": {},
+      "hasTestFiles": true,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "user",
+      "modulePath": ".",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/src/dao",
+      "fullName": "user.dao",
+      "isMacroPackage": false,
+      "output-type": "static",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [
+        "user.model.po",
+        "utility.db",
+        "utility.db.macros"
+      ],
+      "c_libs": {
+        "mysqlclient": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/lib",
+        "mysqlclient_cj": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/lib"
+      },
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "user",
+      "modulePath": ".",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/src/service",
+      "fullName": "user.service",
+      "isMacroPackage": false,
+      "output-type": "static",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [
+        "utility.db"
+      ],
+      "c_libs": {
+        "mysqlclient": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/lib",
+        "mysqlclient_cj": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/lib"
+      },
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "user",
+      "modulePath": ".",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/src/util",
+      "fullName": "user.util",
+      "isMacroPackage": false,
+      "output-type": "static",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [
+        "utility.cache",
+        "utility.http",
+        "utility.jwt"
+      ],
+      "c_libs": {
+        "mysqlclient": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/lib",
+        "mysqlclient_cj": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/lib"
+      },
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "user",
+      "modulePath": ".",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/src/model/entity",
+      "fullName": "user.model.entity",
+      "isMacroPackage": false,
+      "output-type": "static",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [
+        "user.model.po",
+        "user.util"
+      ],
+      "c_libs": {
+        "mysqlclient": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/lib",
+        "mysqlclient_cj": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/lib"
+      },
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "user",
+      "modulePath": ".",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/src/service/impl",
+      "fullName": "user.service.impl",
+      "isMacroPackage": false,
+      "output-type": "static",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [
+        "user.dao",
+        "user.model.entity",
+        "user.model.po",
+        "user.service",
+        "user.util",
+        "utility.db",
+        "utility.db.macros"
+      ],
+      "c_libs": {
+        "mysqlclient": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/lib",
+        "mysqlclient_cj": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/lib"
+      },
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "user",
+      "modulePath": ".",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/src/controller",
+      "fullName": "user.controller",
+      "isMacroPackage": false,
+      "output-type": "static",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [
+        "user.service.impl",
+        "utility.http",
+        "utility.http.macros"
+      ],
+      "c_libs": {
+        "mysqlclient": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/lib",
+        "mysqlclient_cj": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/lib"
+      },
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "user",
+      "modulePath": ".",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/src",
+      "fullName": "user",
+      "isMacroPackage": false,
+      "output-type": "executable",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [
+        "mysqlclient_ffi",
+        "user.controller",
+        "user.util",
+        "utility.db",
+        "utility.http"
+      ],
+      "c_libs": {
+        "mysqlclient": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/lib",
+        "mysqlclient_cj": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/lib"
+      },
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    }
+  ],
+  "binDeps": {
+    "user": {
+      "package-requires": {
+        "mysqlclient_ffi": {
+          "isMacroPackage": false,
+          "requires": [],
+          "cjPath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/lib",
+          "libPath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/lib/mysqlclient_ffi",
+          "libName": "mysqlclient_ffi"
+        }
+      },
+      "packageRequiresSort": [
+        "mysqlclient_ffi"
+      ]
+    }
+  },
+  "crossBinDeps": {}
+}

@@ -1,0 +1,14 @@
+{
+  "packageInformation": {
+    "test": {
+      "rootPackageName": "test",
+      "fileNameHash": "4597205988797344930",
+      "timeStamp": 1728008975,
+      "buildFlag": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    }
+  },
+  "jsonHash": "-4472370204441205632",
+  "rootPackageName": "test"
+}

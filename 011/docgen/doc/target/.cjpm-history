@@ -1,0 +1,23 @@
+{
+  "resolves": [
+    {
+      "rootPackageName": "doc",
+      "modulePath": ".",
+      "packagePath": "/mnt/d/docs/work/cangjie/study/docgen/doc/src",
+      "fullName": "doc",
+      "isMacroPackage": false,
+      "output-type": "dynamic",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [],
+      "c_libs": {},
+      "isTestPkg": false,
+      "accessLevel": "public"
+    }
+  ],
+  "binDeps": {},
+  "crossBinDeps": {}
+}

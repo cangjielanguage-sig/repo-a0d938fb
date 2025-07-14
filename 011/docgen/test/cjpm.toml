@@ -1,0 +1,14 @@
+[dependencies]
+doc = {path = "/mnt/d/docs/work/cangjie/study/docgen/doc"}
+[package]
+  cjc-version = "0.55.3"
+  compile-option = ""
+  description = "nothing here"
+  link-option = ""
+  name = "test"
+  output-type = "dynamic"
+  override-compile-option = ""
+  src-dir = ""
+  target-dir = ""
+  version = "1.0.0"
+  package-configuration = {}

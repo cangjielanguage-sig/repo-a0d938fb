@@ -1,0 +1,25 @@
+[33mwarning[0m: unused variable:'key'
+  [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/db/NoneDatasource.cj:21:27:
+   [36m| [0m
+[36m21[0m [36m| [0m    public func setOption(key: String, value: String): Unit {}[0m
+   [36m| [0m                          [33m^^^ unused variable[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'value'
+  [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/db/NoneDatasource.cj:21:40:
+   [36m| [0m
+[36m21[0m [36m| [0m    public func setOption(key: String, value: String): Unit {}[0m
+   [36m| [0m                                       [33m^^^^^ unused variable[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'sql'
+  [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/db/NoneConnection.cj:27:34:
+   [36m| [0m
+[36m27[0m [36m| [0m    public func prepareStatement(sql: String): Statement {[0m
+   [36m| [0m                                 [33m^^^ unused variable[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+3 warnings generated, 3 warnings printed.

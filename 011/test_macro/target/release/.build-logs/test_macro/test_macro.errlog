@@ -1,0 +1,108 @@
+[33mwarning[0m: unreachable expression
+   [36m| [0m
+   [36m| [0m  /* 5.5 */        if(n is Hashable && n is Equatable < Int64 > && psize == 1) {[0m
+   [36m| [0m [33m_[0m[33m_________________^[0m
+   [36m| [0m[33m|[0m /* 5.6 */            let mem = HashMap < Int64, Int64 >()[0m
+   [36m| [0m[33m|[0m /* 5.7 */            func callee(n: Int64): Int64 {[0m
+   [36m| [0m[33m|[0m /* 5.8 */                if(let Some(x) <- mem.get(n)) {[0m
+   [36m| [0m[33m|[0m /* 5.9 */                    x[0m
+   [36m| [0m[33m|[0m /* 5.10 */                }[0m
+   [36m| [0m[33m|[0m /* 5.11 */                else {[0m
+   [36m| [0m[33m|[0m /* 5.12 */                    let x = { => if(n == 1 || n == 2) {[0m
+   [36m| [0m[33m|[0m /* 5.13 */                        return 1[0m
+   [36m| [0m[33m|[0m /* 5.14 */                    }[0m
+   [36m| [0m[33m|[0m /* 5.15 */                    [0m
+   [36m| [0m[33m|[0m /* 5.16 */                return callee(n - 1) + callee(n - 2) }()[0m
+   [36m| [0m[33m|[0m /* 5.17 */                mem[n] = x[0m
+   [36m| [0m[33m|[0m /* 5.18 */                x[0m
+   [36m| [0m[33m|[0m /* 5.19 */            }[0m
+   [36m| [0m[33m|[0m /* 5.20 */        }[0m
+   [36m| [0m[33m|[0m /* 5.21 */        callee(n)[0m
+   [36m| [0m[33m|[0m /* 5.22 */    }[0m
+   [36m| [0m[33m|[0m /* 5.23 */    else {[0m
+   [36m| [0m[33m|[0m /* 5.24 */        if(n == 1 || n == 2) {[0m
+   [36m| [0m[33m|[0m /* 5.25 */            return 1[0m
+   [36m| [0m[33m|[0m /* 5.26 */        }[0m
+   [36m| [0m[33m|[0m /* 5.27 */        return fib(n - 1) + fib(n - 2)[0m
+   [36m| [0m[33m|[0m                   [36m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ any code following this expression is unreachable[0m
+   [36m| [0m[33m|[0m /* 5.28 */    }[0m
+   [36m| [0m[33m|[0m[33m_[0m[33m______________^ unreachable expression[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+[34mnote[0m: the code after the macro is expanded as follows
+   [36m| [0m
+   [36m| [0m  /* 5.1 */public func fib(n: Int64): Int64 {[0m
+   [36m| [0m [34m_[0m[34m^[0m
+   [36m| [0m[34m|[0m /* 5.2 */    let start = MonoTime.now()[0m
+   [36m| [0m[34m|[0m /* 5.3 */    try {[0m
+   [36m| [0m[34m|[0m /* 5.4 */        let psize = 1[0m
+   [36m| [0m[34m|[0m /* 5.5 */        if(n is Hashable && n is Equatable < Int64 > && psize == 1) {[0m
+   [36m| [0m[34m|[0m /* 5.6 */            let mem = HashMap < Int64, Int64 >()[0m
+   [36m| [0m[34m|[0m /* 5.7 */            func callee(n: Int64): Int64 {[0m
+   [36m| [0m[34m|[0m /* 5.8 */                if(let Some(x) <- mem.get(n)) {[0m
+   [36m| [0m[34m|[0m /* 5.9 */                    x[0m
+   [36m| [0m[34m|[0m /* 5.10 */                }[0m
+   [36m| [0m[34m|[0m /* 5.11 */                else {[0m
+   [36m| [0m[34m|[0m /* 5.12 */                    let x = { => if(n == 1 || n == 2) {[0m
+   [36m| [0m[34m|[0m /* 5.13 */                        return 1[0m
+   [36m| [0m[34m|[0m /* 5.14 */                    }[0m
+   [36m| [0m[34m|[0m /* 5.15 */                    [0m
+   [36m| [0m[34m|[0m /* 5.16 */                return callee(n - 1) + callee(n - 2) }()[0m
+   [36m| [0m[34m|[0m /* 5.17 */                mem[n] = x[0m
+   [36m| [0m[34m|[0m /* 5.18 */                x[0m
+   [36m| [0m[34m|[0m /* 5.19 */            }[0m
+   [36m| [0m[34m|[0m /* 5.20 */        }[0m
+   [36m| [0m[34m|[0m /* 5.21 */        callee(n)[0m
+   [36m| [0m[34m|[0m /* 5.22 */    }[0m
+   [36m| [0m[34m|[0m /* 5.23 */    else {[0m
+   [36m| [0m[34m|[0m /* 5.24 */        if(n == 1 || n == 2) {[0m
+   [36m| [0m[34m|[0m /* 5.25 */            return 1[0m
+   [36m| [0m[34m|[0m /* 5.26 */        }[0m
+   [36m| [0m[34m|[0m /* 5.27 */        return fib(n - 1) + fib(n - 2)[0m
+   [36m| [0m[34m|[0m /* 5.28 */    }[0m
+   [36m| [0m[34m|[0m /* 5.29 */} finally {[0m
+   [36m| [0m[34m|[0m /* 5.30 */    println("fib" + ": ${MonoTime.now() - start}")[0m
+   [36m| [0m[34m|[0m /* 5.31 */}[0m
+   [36m| [0m[34m|[0m /* 5.32 */}[0m
+   [36m| [0m[34m|[0m /* 5.33 */[0m
+   [36m| [0m[34m|[0m[34m_[0m[34m_________^[0m
+   [36m| [0m
+[34mnote[0m: the warning occurs after the macro is expanded
+  [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/013/test_macro/src/fib.cj:5:1:
+   [36m| [0m
+[36m5[0m  [36m| [0m  @Stopwatch[0m
+   [36m| [0m [34m_[0m[34m^[0m
+[36m6[0m  [36m| [0m[34m|[0m @Memorize//当宏接收的参数是一个声明就不必用括号把它包含起来了[0m
+   [36m| [0m[34m|[0m ...[0m
+[36m12[0m [36m| [0m[34m|[0m }[0m
+   [36m| [0m[34m|[0m[34m_[0m[34m^[0m
+   [36m| [0m
+
+[33mwarning[0m: unreachable block in 'if' expression
+   [36m| [0m
+   [36m| [0m    println(/* 14.1 */Float64(if(a == 3) { a * b } else { a + b }) ** Float64(if(a == 3) { a * b } else { a + b }))[0m
+   [36m| [0m                                                        [33m^^^^^^^^^ unreachable block in 'if' expression[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unreachable block in 'if' expression
+   [36m| [0m
+   [36m| [0m    println(/* 14.1 */Float64(if(a == 3) { a * b } else { a + b }) ** Float64(if(a == 3) { a * b } else { a + b }))[0m
+   [36m| [0m                                                                                                        [33m^^^^^^^^^ unreachable block in 'if' expression[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unreachable block in 'if' expression
+   [36m| [0m
+   [36m| [0m  /* 5.23 */    else {[0m
+   [36m| [0m [33m_[0m[33m___________________^[0m
+   [36m| [0m[33m|[0m /* 5.24 */        if(n == 1 || n == 2) {[0m
+   [36m| [0m[33m|[0m /* 5.25 */            return 1[0m
+   [36m| [0m[33m|[0m /* 5.26 */        }[0m
+   [36m| [0m[33m|[0m /* 5.27 */        return fib(n - 1) + fib(n - 2)[0m
+   [36m| [0m[33m|[0m /* 5.28 */    }[0m
+   [36m| [0m[33m|[0m[33m_[0m[33m______________^ unreachable block in 'if' expression[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+4 warnings generated, 4 warnings printed.

@@ -1,0 +1,176 @@
+[33mwarning[0m: unreachable pattern
+  [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/http/HttpServerLauncher.cj:90:42:
+   [36m| [0m
+[36m90[0m [36m| [0m                                    case x: Unit => ()[0m
+   [36m| [0m                                         [33m^^^^^^^ [0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'ctx'
+  [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/http/PrivilegeChecker.cj:18:23:
+   [36m| [0m
+[36m18[0m [36m| [0m    public func check(ctx: HttpContext, patterns: PathPattern): Bool {[0m
+   [36m| [0m                      [33m^^^ unused variable[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'patterns'
+  [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/http/PrivilegeChecker.cj:18:41:
+   [36m| [0m
+[36m18[0m [36m| [0m    public func check(ctx: HttpContext, patterns: PathPattern): Bool {[0m
+   [36m| [0m                                        [33m^^^^^^^^ unused variable[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'ctx'
+  [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/http/AuthChecker.cj:19:23:
+   [36m| [0m
+[36m19[0m [36m| [0m    public func check(ctx: HttpContext, patterns: PathPattern): Bool {[0m
+   [36m| [0m                      [33m^^^ unused variable[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'patterns'
+  [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/http/AuthChecker.cj:19:41:
+   [36m| [0m
+[36m19[0m [36m| [0m    public func check(ctx: HttpContext, patterns: PathPattern): Bool {[0m
+   [36m| [0m                                        [33m^^^^^^^^ unused variable[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'path'
+  [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/http/HttpRequestDistributorImpl.cj:35:26:
+   [36m| [0m
+[36m35[0m [36m| [0m    public func register(path: String, handler: HttpRequestHandler): Unit {[0m
+   [36m| [0m                         [33m^^^^ unused variable[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'handler'
+  [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/http/HttpRequestDistributorImpl.cj:35:40:
+   [36m| [0m
+[36m35[0m [36m| [0m    public func register(path: String, handler: HttpRequestHandler): Unit {[0m
+   [36m| [0m                                       [33m^^^^^^^ unused variable[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'path'
+  [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/http/HttpRequestDistributorImpl.cj:38:26:
+   [36m| [0m
+[36m38[0m [36m| [0m    public func register(path: String, handler: (HttpContext) -> Unit): Unit {[0m
+   [36m| [0m                         [33m^^^^ unused variable[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'handler'
+  [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/http/HttpRequestDistributorImpl.cj:38:40:
+   [36m| [0m
+[36m38[0m [36m| [0m    public func register(path: String, handler: (HttpContext) -> Unit): Unit {[0m
+   [36m| [0m                                       [33m^^^^^^^ unused variable[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused function:'get'
+  [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/http/HttpServerLauncher.cj:39:9:
+   [36m| [0m
+[36m39[0m [36m| [0m          get() {[0m
+   [36m| [0m [33m_[0m[33m________^[0m
+[36m40[0m [36m| [0m[33m|[0m             distributor.patterns[0m
+[36m41[0m [36m| [0m[33m|[0m         }[0m
+   [36m| [0m[33m|[0m[33m_[0m[33m________^ unused function[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unreachable expression
+  [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/http/PathVariable.cj:39:15:
+   [36m| [0m
+[36m39[0m [36m| [0m          }else if(typeInfo == BOOL_TYPE){[0m
+   [36m| [0m [33m_[0m[33m______________^[0m
+[36m40[0m [36m| [0m[33m|[0m             get<Bool>(paramName, path, pattern)[0m
+   [36m| [0m[33m|[0m ...[0m
+[36m42[0m [36m| [0m[33m|[0m             throw HttpMappingException('type of controller function param ${paramName} does not support yet.')[0m
+   [36m| [0m[33m|[0m             [36m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ any code following this expression is unreachable[0m
+[36m43[0m [36m| [0m[33m|[0m         }[0m
+   [36m| [0m[33m|[0m[33m_[0m[33m________^ unreachable expression[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unreachable expression
+  [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/http/RequestHeader.cj:40:15:
+   [36m| [0m
+[36m40[0m [36m| [0m          }else if(typeInfo == BOOL_TYPE){[0m
+   [36m| [0m [33m_[0m[33m______________^[0m
+[36m41[0m [36m| [0m[33m|[0m             get<Bool>(paramName, headers)[0m
+   [36m| [0m[33m|[0m ...[0m
+[36m43[0m [36m| [0m[33m|[0m             throw HttpMappingException('type of controller function param ${paramName} does not support yet.')[0m
+   [36m| [0m[33m|[0m             [36m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ any code following this expression is unreachable[0m
+[36m44[0m [36m| [0m[33m|[0m         }[0m
+   [36m| [0m[33m|[0m[33m_[0m[33m________^ unreachable expression[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unreachable expression
+  [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/http/RequestParam.cj:40:15:
+   [36m| [0m
+[36m40[0m [36m| [0m          }else if(typeInfo == BOOL_TYPE){[0m
+   [36m| [0m [33m_[0m[33m______________^[0m
+[36m41[0m [36m| [0m[33m|[0m             get<Bool>(paramName, form)[0m
+   [36m| [0m[33m|[0m ...[0m
+[36m43[0m [36m| [0m[33m|[0m             throw HttpMappingException('type of controller function param ${paramName} does not support yet.')[0m
+   [36m| [0m[33m|[0m             [36m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ any code following this expression is unreachable[0m
+[36m44[0m [36m| [0m[33m|[0m         }[0m
+   [36m| [0m[33m|[0m[33m_[0m[33m________^ unreachable expression[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'headOnly'
+  [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/http/HttpServerLauncher.cj:57:38:
+   [36m| [0m
+[36m57[0m [36m| [0m                                ctx, headOnly, pattern =>[0m
+   [36m| [0m                                     [33m^^^^^^^^ unused variable[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unreachable expression
+   [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/http/PathPattern.cj:527:28:
+    [36m| [0m
+[36m527[0m [36m| [0m                      node = if (let Some(n) <- iterator.next()) {[0m
+    [36m| [0m [33m_[0m[33m___________________________^[0m
+[36m528[0m [36m| [0m[33m|[0m                         n[0m
+    [36m| [0m[33m|[0m ...[0m
+[36m530[0m [36m| [0m[33m|[0m                         break[0m
+    [36m| [0m[33m|[0m                         [36m~~~~~ any code following this expression is unreachable[0m
+[36m531[0m [36m| [0m[33m|[0m                     }[0m
+    [36m| [0m[33m|[0m[33m_[0m[33m____________________^ unreachable expression[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unreachable expression
+   [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/http/PathPattern.cj:561:28:
+    [36m| [0m
+[36m561[0m [36m| [0m                      node = if (let Some(n) <- iterator.next()) {[0m
+    [36m| [0m [33m_[0m[33m___________________________^[0m
+[36m562[0m [36m| [0m[33m|[0m                         n[0m
+    [36m| [0m[33m|[0m ...[0m
+[36m564[0m [36m| [0m[33m|[0m                         break[0m
+    [36m| [0m[33m|[0m                         [36m~~~~~ any code following this expression is unreachable[0m
+[36m565[0m [36m| [0m[33m|[0m                     }[0m
+    [36m| [0m[33m|[0m[33m_[0m[33m____________________^ unreachable expression[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unreachable expression
+   [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/http/PathPattern.cj:651:20:
+    [36m| [0m
+[36m651[0m [36m| [0m              } else if (Regex(#"^\{[a-zA-Z_]+\w*\}$"#).matches(name).isSome()) {[0m
+    [36m| [0m [33m_[0m[33m___________________^[0m
+[36m652[0m [36m| [0m[33m|[0m                 return this.createPlaceholderNodeIfAbsent(name[1..name.size - 1])[0m
+    [36m| [0m[33m|[0m                 [36m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ any code following this expression is unreachable[0m
+[36m653[0m [36m| [0m[33m|[0m             } else if (Regex(#"^(.*\{[a-zA-Z_]+\w*\}.*)+$"#).matches(name).isSome()) {[0m
+    [36m| [0m[33m|[0m ...[0m
+[36m659[0m [36m| [0m[33m|[0m             }[0m
+    [36m| [0m[33m|[0m[33m_[0m[33m____________^ unreachable expression[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+17 warnings generated, 17 warnings printed.

@@ -1,0 +1,22 @@
+{
+  "packageInformation": {
+    "test_macro": {
+      "rootPackageName": "test_macro",
+      "fileNameHash": "2884036153724789762",
+      "timeStamp": 1731396791,
+      "isBuilt": true,
+      "exeName": "main",
+      "hasSubPkgs": true
+    },
+    "test_macro.macros": {
+      "rootPackageName": "test_macro",
+      "fileNameHash": "759240300174901364",
+      "timeStamp": 1731398051,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    }
+  },
+  "jsonHash": "-3799123850582262551",
+  "rootPackageName": "test_macro"
+}

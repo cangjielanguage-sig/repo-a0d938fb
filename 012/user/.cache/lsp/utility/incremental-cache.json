@@ -1,0 +1,118 @@
+{
+  "packageInformation": {
+    "utility.jwt.exception": {
+      "rootPackageName": "utility",
+      "fileNameHash": "-1096914951208632883",
+      "timeStamp": 1728280920,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "utility.cache": {
+      "rootPackageName": "utility",
+      "fileNameHash": "5983576765573945897",
+      "timeStamp": 1728779943,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "utility.http.exception": {
+      "rootPackageName": "utility",
+      "fileNameHash": "-5187912074703946228",
+      "timeStamp": 1728289095,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "utility.db": {
+      "rootPackageName": "utility",
+      "fileNameHash": "-7464981775127693813",
+      "timeStamp": 1729688210,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": true
+    },
+    "utility.db.macros": {
+      "rootPackageName": "utility",
+      "fileNameHash": "1601705931463780982",
+      "timeStamp": 1731851006,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "utility.base": {
+      "rootPackageName": "utility",
+      "fileNameHash": "9031714236337871565",
+      "timeStamp": 1728779951,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": true
+    },
+    "utility": {
+      "rootPackageName": "utility",
+      "fileNameHash": "8926633371869651466",
+      "timeStamp": 1728779801,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": true
+    },
+    "utility.jwt": {
+      "rootPackageName": "utility",
+      "fileNameHash": "-4667087070124334171",
+      "timeStamp": 1728787681,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": true
+    },
+    "utility.http": {
+      "rootPackageName": "utility",
+      "fileNameHash": "5397560891578290071",
+      "timeStamp": 1729688210,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": true
+    },
+    "utility.db.exception": {
+      "rootPackageName": "utility",
+      "fileNameHash": "-935914331752289984",
+      "timeStamp": 1728873700,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "utility.http.macros": {
+      "rootPackageName": "utility",
+      "fileNameHash": "9085279113115537078",
+      "timeStamp": 1729321467,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "utility.base.macros": {
+      "rootPackageName": "utility",
+      "fileNameHash": "-5322763420988724428",
+      "timeStamp": 1729688025,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "utility.collection": {
+      "rootPackageName": "utility",
+      "fileNameHash": "-7613303109770445101",
+      "timeStamp": 1728779938,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "utility.exception": {
+      "rootPackageName": "utility",
+      "fileNameHash": "-4768011900018279338",
+      "timeStamp": 1729900623,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    }
+  },
+  "jsonHash": "5034606353618245816",
+  "rootPackageName": "utility"
+}

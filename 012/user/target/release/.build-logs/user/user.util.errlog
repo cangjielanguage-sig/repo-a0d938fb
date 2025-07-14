@@ -1,0 +1,9 @@
+[33mwarning[0m: unused variable:'patterns'
+ [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/src/util/AuthChecker.cj:9:41:
+  [36m| [0m
+[36m9[0m [36m| [0m    public func check(ctx: HttpContext, patterns: PathPattern): Bool {[0m
+  [36m| [0m                                        [33m^^^^^^^^ unused variable[0m
+  [36m| [0m
+  [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+1 warning generated, 1 warning printed.

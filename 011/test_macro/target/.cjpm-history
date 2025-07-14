@@ -1,0 +1,46 @@
+{
+  "resolves": [
+    {
+      "rootPackageName": "test_macro",
+      "modulePath": ".",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/013/test_macro/src/macros",
+      "fullName": "test_macro.macros",
+      "isMacroPackage": true,
+      "output-type": "dynamic",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [],
+      "c_libs": {},
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    },
+    {
+      "rootPackageName": "test_macro",
+      "modulePath": ".",
+      "packagePath": "/mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/013/test_macro/src",
+      "fullName": "test_macro",
+      "isMacroPackage": false,
+      "output-type": "executable",
+      "compile-option": "",
+      "native-compile-option": "",
+      "customized-option": {},
+      "link-option": "",
+      "native-link-option": "",
+      "requires": [
+        "test_macro.macros"
+      ],
+      "c_libs": {},
+      "hasTestFiles": false,
+      "hasProdFiles": true,
+      "hasTestsInProdFiles": false,
+      "accessLevel": "public"
+    }
+  ],
+  "binDeps": {},
+  "crossBinDeps": {}
+}

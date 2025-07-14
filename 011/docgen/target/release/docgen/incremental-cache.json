@@ -1,0 +1,14 @@
+{
+  "packageInformation": {
+    "docgen": {
+      "rootPackageName": "docgen",
+      "fileNameHash": "-4106038756245080975",
+      "timeStamp": 1731885079,
+      "isBuilt": true,
+      "exeName": "main",
+      "hasSubPkgs": false
+    }
+  },
+  "jsonHash": "7719778590346986440",
+  "rootPackageName": "docgen"
+}

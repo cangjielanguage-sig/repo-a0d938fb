@@ -1,0 +1,97 @@
+[33mwarning[0m: unused variable:'element'
+  [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/collection/EmptyMap.cj:48:26:
+   [36m| [0m
+[36m48[0m [36m| [0m    public func contains(element: K): Bool {[0m
+   [36m| [0m                         [33m^^^^^^^ unused variable[0m
+   [36m| [0m
+   [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'key'
+   [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/collection/EmptyMap.cj:114:21:
+    [36m| [0m
+[36m114[0m [36m| [0m    public func get(key: K): Option<V> {[0m
+    [36m| [0m                    [33m^^^ unused variable[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'key'
+   [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/collection/EmptyMap.cj:123:26:
+    [36m| [0m
+[36m123[0m [36m| [0m    public func contains(key: K): Bool {[0m
+    [36m| [0m                         [33m^^^ unused variable[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'key'
+   [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/collection/EmptyMap.cj:149:21:
+    [36m| [0m
+[36m149[0m [36m| [0m    public func put(key: K, value: V): Option<V> {[0m
+    [36m| [0m                    [33m^^^ unused variable[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'value'
+   [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/collection/EmptyMap.cj:149:29:
+    [36m| [0m
+[36m149[0m [36m| [0m    public func put(key: K, value: V): Option<V> {[0m
+    [36m| [0m                            [33m^^^^^ unused variable[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'elements'
+   [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/collection/EmptyMap.cj:158:24:
+    [36m| [0m
+[36m158[0m [36m| [0m    public func putAll(elements: Collection<(K, V)>): Unit {[0m
+    [36m| [0m                       [33m^^^^^^^^ unused variable[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'key'
+   [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/collection/EmptyMap.cj:167:24:
+    [36m| [0m
+[36m167[0m [36m| [0m    public func remove(key: K): Option<V> {[0m
+    [36m| [0m                       [33m^^^ unused variable[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'keys'
+   [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/collection/EmptyMap.cj:175:27:
+    [36m| [0m
+[36m175[0m [36m| [0m    public func removeAll(keys: Collection<K>): Unit {[0m
+    [36m| [0m                          [33m^^^^ unused variable[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'predicate'
+   [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/collection/EmptyMap.cj:183:26:
+    [36m| [0m
+[36m183[0m [36m| [0m    public func removeIf(predicate: (K, V) -> Bool): Unit {[0m
+    [36m| [0m                         [33m^^^^^^^^^ unused variable[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'key'
+   [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/collection/EmptyMap.cj:207:29:
+    [36m| [0m
+[36m207[0m [36m| [0m    public operator func [](key: K): V {[0m
+    [36m| [0m                            [33m^^^ unused variable[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'key'
+   [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/collection/EmptyMap.cj:217:29:
+    [36m| [0m
+[36m217[0m [36m| [0m    public operator func [](key: K, value!: V): Unit {[0m
+    [36m| [0m                            [33m^^^ unused variable[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+[33mwarning[0m: unused variable:'value'
+   [36m==>[0m /mnt/d/docs/work/cangjie/出版/图解仓颉高效编程/code/014/user/utility/src/collection/EmptyMap.cj:217:37:
+    [36m| [0m
+[36m217[0m [36m| [0m    public operator func [](key: K, value!: V): Unit {[0m
+    [36m| [0m                                    [33m^^^^^ unused variable[0m
+    [36m| [0m
+    [36m#[0m [0mnote[0m: this warning can be suppressed by setting the compiler option `-Woff unused`
+
+12 warnings generated, 12 warnings printed.

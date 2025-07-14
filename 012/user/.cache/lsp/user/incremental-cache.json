@@ -1,0 +1,86 @@
+{
+  "packageInformation": {
+    "user": {
+      "rootPackageName": "user",
+      "fileNameHash": "6313541391487283329",
+      "timeStamp": 1729325914,
+      "isBuilt": true,
+      "exeName": "main",
+      "hasSubPkgs": true
+    },
+    "user.dao": {
+      "rootPackageName": "user",
+      "fileNameHash": "-1653307349508563844",
+      "timeStamp": 1731851284,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "user.model.entity": {
+      "rootPackageName": "user",
+      "fileNameHash": "-7209809797238948990",
+      "timeStamp": 1729128393,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "user.service.impl": {
+      "rootPackageName": "user",
+      "fileNameHash": "-8404876574943477511",
+      "timeStamp": 1732089150,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "user.util": {
+      "rootPackageName": "user",
+      "fileNameHash": "-2490781782004388264",
+      "timeStamp": 1729318729,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "user.controller": {
+      "rootPackageName": "user",
+      "fileNameHash": "1484589921087636417",
+      "timeStamp": 1729325152,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "user.model": {
+      "rootPackageName": "user",
+      "fileNameHash": "-3623852465847206608",
+      "timeStamp": 1728698440,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": true
+    },
+    "user.macros": {
+      "rootPackageName": "user",
+      "fileNameHash": "-1990721414229503526",
+      "timeStamp": 1729132421,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "user.service": {
+      "rootPackageName": "user",
+      "fileNameHash": "3171282575038999691",
+      "timeStamp": 1729087047,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": true
+    },
+    "user.model.po": {
+      "rootPackageName": "user",
+      "fileNameHash": "-7141618355445258421",
+      "timeStamp": 1729087640,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    }
+  },
+  "jsonHash": "-1921319768984529762",
+  "rootPackageName": "user"
+}
