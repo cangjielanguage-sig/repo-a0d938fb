@@ -26,13 +26,14 @@ func weave(decls: ArrayList<Decl>){
 func weave(decl: FuncDecl): Tokens{
     let name = Token(STRING_LITERAL, decl.identifier.value)
     decl.block.nodes = FuncDecl(quote(
-        func f(){
-            let start = MonoTime.now()
-            try{
-                $(decl.block.nodes)
-            }finally{
-                println($(name) + ': ${MonoTime.now() - start}')
-            }
+        func callee(){
+            $(decl.block.nodes)
+        }
+        let start = MonoTime.now()
+        try{
+            return callee()
+        }finally{
+            println($(name) + ': ${MonoTime.now() - start}')
         }
     )).block.nodes
     quote($decl)
